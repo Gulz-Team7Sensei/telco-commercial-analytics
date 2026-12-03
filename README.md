@@ -8,6 +8,8 @@ on a synthetic data pipeline where every reported number is verified twice.
 > is judged on whether it recovers them. Findings below are statements about that planted
 > scenario, not about any real business.
 
+**[Open the live interactive report](https://app.powerbi.com/view?r=eyJrIjoiZDVhNjJhZWMtMjc5ZC00YWQwLWIzMzItZDM1MzQyMzY0MjQyIiwidCI6IjlhOTU2NzJjLTYyNTItNGUyZS04ZTliLWRlNWYxZDkzMjlmOCJ9)** (Power BI, no sign-in needed)
+
 **[View the full report as a PDF](docs/CommercialPerformance.pdf)** (five pages, no software needed)
 
 ## The question
